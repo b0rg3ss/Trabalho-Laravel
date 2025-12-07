@@ -25,10 +25,5 @@ Projeto mini em Laravel: catálogo de livros com listagem e página de detalhe.
    `php artisan serve`
 8. Acessar:
    `http://127.0.0.1:8000/livros`
-
-## O que entregar
-- Vídeo:  
-- Link do repositório: https://github.com/SEU_USUARIO/trabalho-laravel
-
 ## Observações
 - Projeto usa PHP 8.x e Laravel 12.x.
